@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            background-image: url("simple.jpg");
+            background-size: cover;
+             background-position: center;
+             display: flex;
+             justify-content: center;
+             align-items: center;
+
+        }
+
+        .container{
+            width: 500px;
+            border: 2px solid white;
+            margin: 170px auto;
+            padding: 30px;
+            text-align: center;
+            border-radius: 20px;
+
+        }
+
+        h2{
+            color: white;
+        }
+
+        input{
+            width: 400px;
+            padding: 15px;
+            color: white;
+            background: transparent;
+            font-size: 20px;
+            margin-bottom: 15px;
+            border: 2px solid white;
+            border-radius: 10px;
+            box-shadow: 10px solid gray;
+        }
+
+        input:focus{
+            outline: none;
+        }
+
+        input::placeholder{
+            color: white;
+        }
+
+        label{
+            color: white;
+            display:inline-block;
+            text-align: left;
+            width: 80%;
+        }
+
+        span{
+            color: red;
+        }
+
+        button{
+            padding: 10px 30px;
+            border: 2px solid black ;
+            border-radius:10px ;
+            font-size: 20px;
+        
+            color: rgb(23, 22, 22);
+
+        }
+
+        button:hover{
+            background-color: blue;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Login form</h2>
+        <form action="">
+            <label for="">Phone no.<span>*</span></label> <br>
+            <input type="text" name="" id="" placeholder="enter your phone no.">
+            <br>
+            <label for="">Password <span>*</span></label><br>
+            <input type="text" placeholder="enter your password">
+            <br>
+            <button type="submit">Login</button>
+        </form>
+
+
+    </div>
+</body>
+</html>
